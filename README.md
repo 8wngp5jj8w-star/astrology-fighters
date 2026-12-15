@@ -1,6 +1,6 @@
 # Astrology Fighters: touch test
 
-Version 0.7.1. Right thumb taps for a quick hit and swipes for a heavy; big SPECIAL and SUPER buttons sit in the bottom corners and can be moved and resized from Main menu > Button layout. Hit and arrow effects use pixelfx sprite sheets (MIT, https://github.com/patch-gg/pixelfx). Sagittarius (Libra moon, Leo rising) is the default fighter. Win a round without getting hit for PERFECT and the Ultimate finisher, or watch it from the main menu. A playable web build of the touch-control test for a retro pixel-art fighting game, made with Godot 4.8.
+Version 0.8.0. Right thumb taps for a quick hit and swipes for a heavy; big SPECIAL and SUPER buttons sit in the bottom corners and can be moved and resized from Main menu > Button layout. Hit and arrow effects use pixelfx sprite sheets (MIT, https://github.com/patch-gg/pixelfx). Sagittarius (Libra moon, Leo rising) is the default fighter. Win a round without getting hit for PERFECT and the Ultimate finisher, or watch it from the main menu. A playable web build of the touch-control test for a retro pixel-art fighting game, made with Godot 4.8.
 
 Play: open the GitHub Pages address in Safari on an iPhone, then Share > Add to Home Screen to launch it full screen. Hold the phone sideways.
 

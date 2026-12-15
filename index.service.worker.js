@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797295804|3808480';
+const CACHE_VERSION = '1797376875|3498253';
 /** @type {string} */
 const CACHE_PREFIX = 'Astrology Fighte-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
