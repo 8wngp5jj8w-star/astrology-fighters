@@ -1,6 +1,6 @@
 # Astrology Fighters: touch test
 
-Version 0.5.2. Sagittarius (Libra moon, Leo rising) is the default fighter. A playable web build of the touch-control test for a retro pixel-art fighting game, made with Godot 4.8.
+Version 0.6.0. Sagittarius (Libra moon, Leo rising) is the default fighter. Win a round without getting hit for PERFECT and the Ultimate finisher, or watch it from the main menu. A playable web build of the touch-control test for a retro pixel-art fighting game, made with Godot 4.8.
 
 Play: open the GitHub Pages address in Safari on an iPhone, then Share > Add to Home Screen to launch it full screen. Hold the phone sideways.
 
