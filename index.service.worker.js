@@ -1,4 +1,4 @@
-const BUILD = '0.20.2-1798074100';
+const BUILD = '0.21.0-1798074597';
 const CACHE = 'af-' + BUILD;
 const OFFLINE = 'index.offline.html';
 const FILES = ['index.html', 'index.js', 'index.offline.html', 'index.icon.png', 'index.apple-touch-icon.png', 'index.audio.worklet.js', 'index.audio.position.worklet.js', 'index.wasm', 'index.pck', 'index.manifest.json'];
